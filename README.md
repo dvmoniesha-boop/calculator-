@@ -26,5 +26,4 @@ A responsive calculator built with HTML, CSS and vanilla JavaScript. It does not
 
 ## Files
 - `index.html` — page structure
-- `style.css` — styling and responsive layout
-- `script.js` — calculator logic and LocalStorage history
+
